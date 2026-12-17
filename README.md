@@ -10,6 +10,8 @@ equipo usa todos los días, en la oficina y en terreno.
 una suite de más de 15 módulos en producción para un proyecto hospitalario de gran escala.
 La diseñé, programé, desplegué y mantengo de punta a punta.
 
+[![Módulos de la plataforma (datos ficticios)](https://raw.githubusercontent.com/vecmaw/plataforma-gestion-obra/main/img/portada/collage.png)](https://github.com/vecmaw/plataforma-gestion-obra)
+
 - 📋 **Minutas de seguridad** con cámara de terreno sin red e IA que sugiere el procedimiento que aplica
 - 📊 **Paneles de indicadores** de calidad, programación y correspondencia, con informes en PDF
 - 🔎 **Buscador documental** de texto completo sobre miles de documentos
